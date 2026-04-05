@@ -1,0 +1,36 @@
+model:
+  model_name: "Qwen/Qwen2.5-0.5B-Instruct"
+
+training:
+  output_dir: "models/campusmind-lora"
+  num_train_epochs: 3
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 8
+  learning_rate: 2.0e-4
+  warmup_ratio: 0.1
+  lr_scheduler_type: "cosine"
+  save_steps: 50
+  logging_steps: 10
+  dataloader_num_workers: 0
+  trainer_kwargs:
+    remove_unused_columns: false
+
+data:
+  train:
+    collator_name: "text_completions_only_with_padding"
+    collator_kwargs:
+      response_template: "<|im_start|>assistant\n"
+      instruction_template: "<|im_start|>user\n"
+    datasets:
+      - dataset_name: "text_sft_jsonl"
+        dataset_path: "data/campus_qa.jsonl"
+
+peft:
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  lora_target_modules:
+    - "q_proj"
+    - "v_proj"
+  lora_bias: "none"
+  lora_task_type: "CAUSAL_LM"

@@ -1,0 +1,90 @@
+[2026-04-05 01:05:21,305][oumi][rank0][pid:18468][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:05:32,160][oumi][rank0][pid:18468][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:05:34,658][oumi][rank0][pid:18468][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:05:35,034][oumi][rank0][pid:18468][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:18:57,545][oumi][rank0][pid:18468][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:18:57,554][oumi][rank0][pid:18468][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:18:57,555][oumi][rank0][pid:18468][MainThread][INFO]][train.py:564] Training init time: 816.280s
+[2026-04-05 01:18:57,555][oumi][rank0][pid:18468][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:20:23,926][oumi][rank0][pid:14328][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:20:26,430][oumi][rank0][pid:14328][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:20:27,562][oumi][rank0][pid:14328][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:20:27,935][oumi][rank0][pid:14328][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:20:28,806][oumi][rank0][pid:14328][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:20:28,815][oumi][rank0][pid:14328][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:20:28,816][oumi][rank0][pid:14328][MainThread][INFO]][train.py:564] Training init time: 4.913s
+[2026-04-05 01:20:28,816][oumi][rank0][pid:14328][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:22:09,162][oumi][rank0][pid:18236][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:22:12,375][oumi][rank0][pid:18236][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:22:12,400][oumi][rank0][pid:18236][MainThread][INFO]][base_map_dataset.py:92] Creating map dataset (type: TextSftJsonLinesDataset)... dataset_name: 'text_sft_jsonl'
+[2026-04-05 01:22:12,501][oumi][rank0][pid:18236][MainThread][INFO]][base_map_dataset.py:313] TextSftJsonLinesDataset: features=dict_keys(['input_ids', 'attention_mask'])
+[2026-04-05 01:22:12,608][oumi][rank0][pid:18236][MainThread][INFO]][base_map_dataset.py:377] Finished transforming dataset (TextSftJsonLinesDataset)! Speed: 233.55 examples/sec. Examples: 25. Duration: 0.1 sec. Transform workers: 1.
+[2026-04-05 01:22:12,611][oumi][rank0][pid:18236][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:22:12,995][oumi][rank0][pid:18236][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:22:13,879][oumi][rank0][pid:18236][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:22:13,889][oumi][rank0][pid:18236][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:22:13,889][oumi][rank0][pid:18236][MainThread][INFO]][train.py:564] Training init time: 4.745s
+[2026-04-05 01:22:13,889][oumi][rank0][pid:18236][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:22:57,410][oumi][rank0][pid:2716][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:23:07,772][oumi][rank0][pid:2716][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:23:07,778][oumi][rank0][pid:2716][MainThread][INFO]][base_map_dataset.py:92] Creating map dataset (type: TextSftJsonLinesDataset)... dataset_name: 'text_sft_jsonl'
+[2026-04-05 01:23:07,835][oumi][rank0][pid:2716][MainThread][INFO]][base_map_dataset.py:313] TextSftJsonLinesDataset: features=dict_keys(['input_ids', 'attention_mask'])
+[2026-04-05 01:23:07,925][oumi][rank0][pid:2716][MainThread][INFO]][base_map_dataset.py:377] Finished transforming dataset (TextSftJsonLinesDataset)! Speed: 278.56 examples/sec. Examples: 25. Duration: 0.1 sec. Transform workers: 1.
+[2026-04-05 01:23:07,928][oumi][rank0][pid:2716][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:23:10,352][oumi][rank0][pid:2716][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:23:14,333][oumi][rank0][pid:2716][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:23:14,344][oumi][rank0][pid:2716][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:23:14,344][oumi][rank0][pid:2716][MainThread][INFO]][train.py:564] Training init time: 16.951s
+[2026-04-05 01:23:14,345][oumi][rank0][pid:2716][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:24:55,035][oumi][rank0][pid:22596][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:25:00,444][oumi][rank0][pid:22596][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:25:00,448][oumi][rank0][pid:22596][MainThread][INFO]][base_map_dataset.py:92] Creating map dataset (type: TextSftJsonLinesDataset)... dataset_name: 'text_sft_jsonl'
+[2026-04-05 01:25:00,497][oumi][rank0][pid:22596][MainThread][INFO]][base_map_dataset.py:313] TextSftJsonLinesDataset: features=dict_keys(['input_ids', 'attention_mask'])
+[2026-04-05 01:25:00,569][oumi][rank0][pid:22596][MainThread][INFO]][base_map_dataset.py:377] Finished transforming dataset (TextSftJsonLinesDataset)! Speed: 358.59 examples/sec. Examples: 25. Duration: 0.1 sec. Transform workers: 1.
+[2026-04-05 01:25:00,571][oumi][rank0][pid:22596][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:25:02,213][oumi][rank0][pid:22596][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:25:05,577][oumi][rank0][pid:22596][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:25:05,586][oumi][rank0][pid:22596][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:25:05,586][oumi][rank0][pid:22596][MainThread][INFO]][train.py:564] Training init time: 10.571s
+[2026-04-05 01:25:05,586][oumi][rank0][pid:22596][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:29:20,699][oumi][rank0][pid:7288][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:29:31,376][oumi][rank0][pid:7288][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:29:31,382][oumi][rank0][pid:7288][MainThread][INFO]][base_map_dataset.py:92] Creating map dataset (type: TextSftJsonLinesDataset)... dataset_name: 'text_sft_jsonl'
+[2026-04-05 01:29:31,430][oumi][rank0][pid:7288][MainThread][INFO]][base_map_dataset.py:313] TextSftJsonLinesDataset: features=dict_keys(['input_ids', 'attention_mask'])
+[2026-04-05 01:29:31,503][oumi][rank0][pid:7288][MainThread][INFO]][base_map_dataset.py:377] Finished transforming dataset (TextSftJsonLinesDataset)! Speed: 346.41 examples/sec. Examples: 25. Duration: 0.1 sec. Transform workers: 1.
+[2026-04-05 01:29:31,506][oumi][rank0][pid:7288][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:29:34,506][oumi][rank0][pid:7288][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:29:38,401][oumi][rank0][pid:7288][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:29:38,412][oumi][rank0][pid:7288][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:29:38,412][oumi][rank0][pid:7288][MainThread][INFO]][train.py:564] Training init time: 17.730s
+[2026-04-05 01:29:38,412][oumi][rank0][pid:7288][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:48:52,643][oumi][rank0][pid:14772][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:48:54,601][oumi][rank0][pid:14772][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:48:54,612][oumi][rank0][pid:14772][MainThread][INFO]][base_map_dataset.py:92] Creating map dataset (type: TextSftJsonLinesDataset)... dataset_name: 'text_sft_jsonl'
+[2026-04-05 01:48:54,683][oumi][rank0][pid:14772][MainThread][INFO]][base_map_dataset.py:313] TextSftJsonLinesDataset: features=dict_keys(['input_ids', 'attention_mask'])
+[2026-04-05 01:48:54,796][oumi][rank0][pid:14772][MainThread][INFO]][base_map_dataset.py:377] Finished transforming dataset (TextSftJsonLinesDataset)! Speed: 230.14 examples/sec. Examples: 25. Duration: 0.1 sec. Transform workers: 1.
+[2026-04-05 01:48:54,800][oumi][rank0][pid:14772][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 01:48:55,157][oumi][rank0][pid:14772][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 01:48:56,028][oumi][rank0][pid:14772][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 01:48:56,043][oumi][rank0][pid:14772][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 01:48:56,043][oumi][rank0][pid:14772][MainThread][INFO]][train.py:564] Training init time: 3.416s
+[2026-04-05 01:48:56,043][oumi][rank0][pid:14772][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
+[2026-04-05 01:53:40,140][oumi][rank0][pid:4632][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:53:43,378][oumi][rank0][pid:4632][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 01:55:32,983][oumi][rank0][pid:22728][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 01:55:36,562][oumi][rank0][pid:22728][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 02:00:18,599][oumi][rank0][pid:7652][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 02:00:21,651][oumi][rank0][pid:7652][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 02:01:51,099][oumi][rank0][pid:20336][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 02:01:52,937][oumi][rank0][pid:20336][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 02:03:45,701][oumi][rank0][pid:25624][MainThread][INFO]][train.py:324] Training config saved to models\campusmind-lora\telemetry\training_config.yaml
+[2026-04-05 02:03:47,585][oumi][rank0][pid:25624][MainThread][INFO]][models.py:499] Using the model's built-in chat template for model 'Qwen/Qwen2.5-0.5B-Instruct'.
+[2026-04-05 02:03:47,587][oumi][rank0][pid:25624][MainThread][INFO]][base_map_dataset.py:92] Creating map dataset (type: TextSftJsonLinesDataset)... dataset_name: 'text_sft_jsonl'
+[2026-04-05 02:03:47,633][oumi][rank0][pid:25624][MainThread][INFO]][base_map_dataset.py:313] TextSftJsonLinesDataset: features=dict_keys(['input_ids', 'attention_mask'])
+[2026-04-05 02:03:47,699][oumi][rank0][pid:25624][MainThread][INFO]][base_map_dataset.py:377] Finished transforming dataset (TextSftJsonLinesDataset)! Speed: 382.83 examples/sec. Examples: 25. Duration: 0.1 sec. Transform workers: 1.
+[2026-04-05 02:03:47,701][oumi][rank0][pid:25624][MainThread][INFO]][models.py:287] Building model using device_map: auto (DeviceRankInfo(world_size=1, rank=0, local_world_size=1, local_rank=0))...
+[2026-04-05 02:03:49,778][oumi][rank0][pid:25624][MainThread][INFO]][models.py:363] Using model class: <class 'transformers.models.auto.modeling_auto.AutoModelForCausalLM'> to instantiate model.
+[2026-04-05 02:03:50,697][oumi][rank0][pid:25624][MainThread][INFO]][torch_profiler_utils.py:163] PROF: Torch Profiler disabled!
+[2026-04-05 02:03:50,705][oumi][rank0][pid:25624][MainThread][INFO]][device_utils.py:343] GPU Metrics Before Training: GPU runtime info: None.
+[2026-04-05 02:03:50,705][oumi][rank0][pid:25624][MainThread][INFO]][train.py:564] Training init time: 5.022s
+[2026-04-05 02:03:50,705][oumi][rank0][pid:25624][MainThread][INFO]][train.py:565] Starting training... (TrainerType.HF, transformers: 4.57.6)
